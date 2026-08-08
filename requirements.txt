@@ -1,0 +1,6 @@
+streamlit>=1.36
+groq>=0.9
+python-dotenv>=1.0
+pypdf>=4.2
+gTTS
+quiz
